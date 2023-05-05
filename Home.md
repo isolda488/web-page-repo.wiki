@@ -1,0 +1,3 @@
+# Welcome to the Brocadero wiki!
+
+A contract manufacturing (CM) company that manufactures electronic circuit boards for large OEMs (Orginal Equipment Manufactures).  The OEMS design the hardware and circuits, and the CKs build the boards using the designs provided.  The CMs use state-of-the-art manufacturing assembly techniques which include automated assembly lines where machines soldered to the boards and wash the boards after they are soldered.  
